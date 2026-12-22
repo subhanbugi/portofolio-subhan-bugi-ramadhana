@@ -1,0 +1,39 @@
+{
+  "timeline": [
+    {
+      "period": "2026 - Sekarang",
+      "title": "Belajar Mandiri Software Engineering & Web Dev",
+      "organization": "Jalur Belajar Pribadi (Self-Paced)",
+      "type": "Pembelajaran",
+      "description": "Membangun proyek web bertahap dengan HTML, CSS, JavaScript modular, integrasi data JSON, dan alur kerja pengembangan di Antigravity IDE.",
+      "tags": [
+        "Clean Code",
+        "Web Architecture",
+        "JavaScript"
+      ]
+    },
+    {
+      "period": "2025",
+      "title": "Eksplorasi Dasar Frontend & UI Responsif",
+      "organization": "Latihan Proyek Kecil",
+      "type": "Proyek",
+      "description": "Mempelajari layout modern Flexbox & CSS Grid, sistem tema dark/light berbasis CSS Variables, serta dasar aksesibilitas web.",
+      "tags": [
+        "HTML5",
+        "CSS3",
+        "Responsive Design"
+      ]
+    },
+    {
+      "period": "Tahun - Tahun",
+      "title": "Isi Riwayat Pendidikan / Pelatihan Kamu",
+      "organization": "Nama Sekolah / Kampus / Bootcamp",
+      "type": "Pendidikan",
+      "description": "Contoh entri placeholder. Edit bagian ini di file data/experience.json untuk menampilkan pendidikan, magang, atau pengalaman organisasi asli kamu.",
+      "tags": [
+        "Placeholder",
+        "Edit JSON"
+      ]
+    }
+  ]
+}

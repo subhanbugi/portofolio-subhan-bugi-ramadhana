@@ -1,0 +1,35 @@
+{
+  "name": "Subhan Bugi Pratama",
+  "initials": "SB",
+  "role": "Aspiring Software Engineer & Web Developer",
+  "tagline": "Membangun antarmuka web yang bersih, terstruktur, dan mudah dirawat sambil terus mendalami fondasi software engineering.",
+  "bio": [
+    "Halo! Saya Subhan Bugi Pratama, pembelajar dan pengembang web yang fokus pada pembuatan aplikasi berbasis HTML, CSS, JavaScript, serta konsep rekayasa perangkat lunak yang rapi.",
+    "Saat ini saya aktif mengeksplorasi pemisahan arsitektur kode, konsumsi data JSON/API, desain responsif, dan alur kerja pengembangan modern menggunakan Google Antigravity IDE."
+  ],
+  "location": "Indonesia",
+  "availability": "Terbuka untuk kolaborasi & proyek belajar",
+  "avatar": "./assets/images/avatar-subhan.svg",
+  "cvPath": "./assets/docs/cv-template.txt",
+  "contact": {
+    "email": "subhan.pratama@example.com",
+    "github": "https://github.com/username-kamu",
+    "linkedin": "https://linkedin.com/in/username-kamu",
+    "instagram": "https://instagram.com/username-kamu"
+  },
+  "highlights": [
+    {
+      "label": "Fokus Utama",
+      "value": "Web Dev"
+    },
+    {
+      "label": "Proyek Latihan",
+      "value": "04+"
+    },
+    {
+      "label": "Pendekatan",
+      "value": "Clean Code"
+    }
+  ],
+  "_catatan": "Ubah semua nilai placeholder (email, link sosial media, lokasi, bio) sesuai data asli kamu di file data/profile.json."
+}

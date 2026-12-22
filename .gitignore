@@ -1,0 +1,16 @@
+# File sistem operasi
+.DS_Store
+Thumbs.db
+
+# Environment & rahasia (jangan pernah commit API key)
+.env
+.env.local
+
+# Folder dependensi & build (jika nanti kamu pakai Node.js/Vite)
+node_modules/
+dist/
+build/
+
+# Pengaturan editor lokal
+.vscode/
+.idea/

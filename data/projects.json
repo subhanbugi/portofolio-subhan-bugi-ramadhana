@@ -1,0 +1,95 @@
+{
+  "projects": [
+    {
+      "id": "taskflow-app",
+      "title": "TaskFlow - Manajemen Tugas Harian",
+      "category": "frontend",
+      "year": "2026",
+      "featured": true,
+      "summary": "Aplikasi pencatat tugas ringan dengan filter status, penyimpanan lokal browser, dan antarmuka responsif.",
+      "description": "Proyek latihan untuk memahami manipulasi DOM, pemisahan fungsi state dari tampilan UI, serta persistensi data menggunakan localStorage tanpa library eksternal.",
+      "tech": [
+        "HTML5",
+        "CSS3",
+        "JavaScript",
+        "localStorage"
+      ],
+      "image": "./assets/images/project-taskflow.svg",
+      "highlights": [
+        "CRUD tugas (tambah, tandai selesai, hapus) dengan struktur fungsi modular.",
+        "Filter tampilan Semua, Aktif, dan Selesai.",
+        "Penyimpanan otomatis di browser menggunakan localStorage."
+      ],
+      "demoUrl": "#",
+      "repoUrl": "https://github.com/username-kamu/taskflow-app"
+    },
+    {
+      "id": "weather-dashboard",
+      "title": "CekCuaca - Dashboard Info Cuaca",
+      "category": "web",
+      "year": "2026",
+      "featured": true,
+      "summary": "Antarmuka dashboard cuaca modular yang dirancang untuk mengonsumsi data JSON dari REST API publik.",
+      "description": "Dirancang untuk mempraktikkan asynchronous JavaScript (fetch, async/await), penanganan status loading dan error jaringan, serta tata letak CSS Grid yang adaptif.",
+      "tech": [
+        "HTML5",
+        "CSS Grid",
+        "Fetch API",
+        "JSON"
+      ],
+      "image": "./assets/images/project-weather.svg",
+      "highlights": [
+        "Pemisahan layer pengambil data dan komponen renderer UI.",
+        "Penanganan kondisi error saat koneksi gagal atau kota tidak ditemukan.",
+        "Tampilan kartu metrik yang tetap rapi di layar ponsel dan desktop."
+      ],
+      "demoUrl": "#",
+      "repoUrl": "https://github.com/username-kamu/cekcuaca-web"
+    },
+    {
+      "id": "finote-tracker",
+      "title": "FinNote - Catatan Keuangan Pribadi",
+      "category": "frontend",
+      "year": "2025",
+      "featured": true,
+      "summary": "Aplikasi pencatatan pemasukan dan pengeluaran sederhana dengan ringkasan saldo otomatis.",
+      "description": "Berfokus pada pengolahan data array di JavaScript (map, filter, reduce), validasi input form agar tidak ada angka negatif/kosong, serta format mata uang Rupiah.",
+      "tech": [
+        "JavaScript ES6",
+        "CSS Variables",
+        "Intl API"
+      ],
+      "image": "./assets/images/project-finance.svg",
+      "highlights": [
+        "Kalkulasi saldo real-time dengan Array.prototype.reduce.",
+        "Format angka Rupiah konsisten memakai Intl.NumberFormat.",
+        "Validasi form di sisi klien untuk mencegah data tidak valid."
+      ],
+      "demoUrl": "#",
+      "repoUrl": "https://github.com/username-kamu/finnote-tracker"
+    },
+    {
+      "id": "notes-rest-api",
+      "title": "Simple Notes REST API Design",
+      "category": "backend",
+      "year": "2025",
+      "featured": false,
+      "summary": "Rancangan skema endpoint CRUD dan dokumentasi kontrak JSON untuk aplikasi catatan berbasis backend.",
+      "description": "Latihan memahami prinsip dasar RESTful API: pemetaan metode HTTP (GET, POST, PUT, DELETE), struktur status code, dan format respons error yang konsisten.",
+      "tech": [
+        "REST API",
+        "JSON Schema",
+        "Node.js",
+        "Git"
+      ],
+      "image": "./assets/images/project-api.svg",
+      "highlights": [
+        "Dokumentasi endpoint standar dengan contoh request/response JSON.",
+        "Standarisasi kode status HTTP (200, 201, 400, 404, 500).",
+        "Pemisahan antara layer route, controller, dan data."
+      ],
+      "demoUrl": "#",
+      "repoUrl": "https://github.com/username-kamu/simple-notes-api"
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="400" y2="400" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0F172A"/>
+      <stop offset="100%" stop-color="#1E293B"/>
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="60" y1="60" x2="340" y2="340" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#10B981"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#94A3B8" stroke-opacity="0.09" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="400" height="400" rx="32" fill="url(#bgGrad)"/>
+  <rect width="400" height="400" rx="32" fill="url(#grid)"/>
+  <circle cx="315" cy="85" r="72" fill="#38BDF8" fill-opacity="0.12"/>
+  <circle cx="90" cy="325" r="88" fill="#10B981" fill-opacity="0.12"/>
+  <rect x="44" y="44" width="312" height="312" rx="26" stroke="url(#accentGrad)" stroke-opacity="0.35" stroke-width="2" stroke-dasharray="8 8"/>
+
+  <!-- Subtle corner code bracket icons -->
+  <path d="M84 96l-12 12 12 12" stroke="#38BDF8" stroke-opacity="0.5" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M316 96l12 12-12 12" stroke="#10B981" stroke-opacity="0.5" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Outer monogram badge -->
+  <circle cx="200" cy="182" r="88" fill="#0B1120" stroke="url(#accentGrad)" stroke-width="4"/>
+  <circle cx="200" cy="182" r="74" stroke="#334155" stroke-width="1" stroke-dasharray="4 6"/>
+
+  <!-- Pure vector 'S' -->
+  <path d="M188 160c0-8.5-7.2-13.5-18.5-13.5-11.2 0-18.5 5-18.5 13.5 0 9 7 12.2 18.5 14.5 11.8 2.4 18.8 6 18.8 15.2 0 9.6-7.5 14.8-19.3 14.8-12 0-19.5-5.3-19.5-15" stroke="#F8FAFC" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Pure vector 'B' -->
+  <path d="M214 147h22.5c10 0 16.5 5 16.5 13.6 0 7-4.4 11.6-10.8 13.2 7.8 1.6 12.8 7 12.8 14.8 0 9.8-7.5 15.4-18.5 15.4h-22.5v-57z" stroke="url(#accentGrad)" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+  <line x1="214" y1="174.5" x2="241" y2="174.5" stroke="url(#accentGrad)" stroke-width="9" stroke-linecap="round"/>
+
+  <!-- Bottom status bar pill (clean geometric UI bars instead of missing fonts) -->
+  <rect x="86" y="294" width="228" height="40" rx="20" fill="#0B1120" stroke="#334155" stroke-width="1.5"/>
+  <circle cx="114" cy="314" r="5.5" fill="#10B981"/>
+  <rect x="132" y="309" width="102" height="10" rx="5" fill="#E2E8F0" fill-opacity="0.9"/>
+  <rect x="244" y="309" width="46" height="10" rx="5" fill="#38BDF8" fill-opacity="0.55"/>
+</svg>

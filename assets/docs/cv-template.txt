@@ -1,0 +1,25 @@
+TEMPLATE CV - SUBHAN BUGI PRATAMA
+==================================
+Catatan: Ganti file ini dengan PDF CV asli kamu (misalnya cv-subhan-bugi-pratama.pdf),
+lalu perbarui nilai "cvPath" di file data/profile.json menjadi "./assets/docs/cv-subhan-bugi-pratama.pdf".
+
+1. INFORMASI KONTAK
+   Nama     : Subhan Bugi Pratama
+   Email    : [isi-email-kamu@example.com]
+   GitHub   : [https://github.com/username-kamu]
+   LinkedIn : [https://linkedin.com/in/username-kamu]
+
+2. RINGKASAN SINGKAT
+   [Tulis 2-3 kalimat tentang fokus belajar atau bidang software engineering yang diminati.]
+
+3. KEAHLIAN TEKNIS
+   - Frontend : HTML5, CSS3 (Flexbox/Grid), JavaScript (ES6+)
+   - Dasar SE : Modular Architecture, JSON/REST API, Debugging, Git
+
+4. PROYEK PILIHAN
+   - TaskFlow - Manajemen Tugas Harian
+   - CekCuaca - Dashboard Info Cuaca
+   - FinNote - Catatan Keuangan Pribadi
+
+5. PENDIDIKAN / PELATIHAN
+   - [Nama Sekolah / Kampus / Kursus] - [Tahun]

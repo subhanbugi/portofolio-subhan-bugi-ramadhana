@@ -1,0 +1,11 @@
+{
+  "name": "portofolio-subhan-bugi-pratama",
+  "version": "1.0.0",
+  "description": "Website portofolio statis modular (HTML, CSS, JS ES Modules, JSON data, SVG assets) siap dibuka di Google Antigravity IDE.",
+  "private": true,
+  "scripts": {
+    "dev": "python3 -m http.server 5500",
+    "dev:win": "python -m http.server 5500"
+  },
+  "author": "Subhan Bugi Pratama"
+}

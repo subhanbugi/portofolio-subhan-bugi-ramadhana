@@ -1,0 +1,57 @@
+/* Design tokens terpusat agar warna & tipografi konsisten dan mudah diubah */
+:root {
+  --bg-primary: #0b0f17;
+  --bg-secondary: #111827;
+  --bg-surface: #151e2e;
+  --bg-surface-hover: #1b263b;
+
+  --text-primary: #f1f5f9;
+  --text-secondary: #cbd5e1;
+  --text-muted: #94a3b8;
+
+  --border-subtle: rgba(148, 163, 184, 0.16);
+  --border-strong: rgba(56, 189, 248, 0.4);
+
+  --accent-primary: #38bdf8;
+  --accent-secondary: #10b981;
+  --accent-soft: rgba(56, 189, 248, 0.12);
+  --accent-danger: #f43f5e;
+  --accent-warning: #f59e0b;
+
+  --font-sans: "Plus Jakarta Sans", "Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --font-mono: "JetBrains Mono", "Fira Code", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+
+  --radius-sm: 8px;
+  --radius-md: 14px;
+  --radius-lg: 20px;
+  --radius-pill: 999px;
+
+  --shadow-card: 0 12px 32px rgba(2, 6, 23, 0.35);
+  --shadow-modal: 0 24px 64px rgba(2, 6, 23, 0.65);
+
+  --container-max: 1120px;
+  --nav-height: 72px;
+  --transition-fast: 180ms ease;
+}
+
+/* Override token saat user mengaktifkan mode terang */
+[data-theme="light"] {
+  --bg-primary: #f8fafc;
+  --bg-secondary: #ffffff;
+  --bg-surface: #ffffff;
+  --bg-surface-hover: #f1f5f9;
+
+  --text-primary: #0f172a;
+  --text-secondary: #334155;
+  --text-muted: #64748b;
+
+  --border-subtle: rgba(15, 23, 42, 0.1);
+  --border-strong: rgba(2, 132, 199, 0.45);
+
+  --accent-primary: #0284c7;
+  --accent-secondary: #059669;
+  --accent-soft: rgba(2, 132, 199, 0.1);
+
+  --shadow-card: 0 8px 24px rgba(15, 23, 42, 0.08);
+  --shadow-modal: 0 20px 56px rgba(15, 23, 42, 0.22);
+}

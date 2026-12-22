@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="id" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Subhan Bugi Pratama — Portofolio Software Engineering</title>
+  <meta
+    name="description"
+    content="Portofolio web Subhan Bugi Pratama yang dibangun dengan HTML, CSS, JavaScript modular, dan data JSON terpisah."
+  />
+  <link rel="icon" type="image/svg+xml" href="./assets/icons/favicon.svg" />
+  <link rel="stylesheet" href="./css/variables.css" />
+  <link rel="stylesheet" href="./css/style.css" />
+</head>
+<body>
+  <!-- Peringatan ramah jika file dibuka lewat file:// tanpa local server -->
+  <div id="error-banner" class="alert-banner" role="alert" hidden>
+    <div class="container">
+      <strong>Data JSON belum dapat dimuat:</strong>
+      <span id="error-banner-detail"></span>
+    </div>
+  </div>
+
+  <!-- Navigasi Utama -->
+  <header class="site-header">
+    <div class="container nav-wrapper">
+      <a href="#beranda" class="brand" aria-label="Kembali ke beranda">
+        <span id="brand-initials" class="brand-badge">SB</span>
+        <span id="brand-name">Subhan Bugi Pratama</span>
+      </a>
+
+      <nav aria-label="Navigasi utama">
+        <ul id="nav-menu" class="nav-menu">
+          <li><a href="#tentang" class="nav-link">Tentang</a></li>
+          <li><a href="#proyek" class="nav-link">Proyek</a></li>
+          <li><a href="#keahlian" class="nav-link">Keahlian</a></li>
+          <li><a href="#perjalanan" class="nav-link">Perjalanan</a></li>
+          <li><a href="#kontak" class="nav-link">Kontak</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <button
+          id="theme-toggle"
+          class="icon-btn"
+          type="button"
+          aria-label="Ganti tema warna"
+          title="Ganti tema"
+        >
+          <span id="theme-icon" aria-hidden="true">☀</span>
+        </button>
+        <button
+          id="mobile-menu-btn"
+          class="icon-btn mobile-menu-btn"
+          type="button"
+          aria-label="Buka menu navigasi"
+          aria-expanded="false"
+          aria-controls="nav-menu"
+        >
+          <span aria-hidden="true">☰</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section id="beranda" class="hero">
+      <div class="container hero-grid">
+        <div>
+          <div class="status-pill">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span id="availability-text">Terbuka untuk kolaborasi &amp; proyek belajar</span>
+          </div>
+          <p class="hero-eyebrow">// halo, saya</p>
+          <h1 id="hero-name" class="hero-title">Subhan Bugi Pratama</h1>
+          <p id="hero-role" class="hero-role">Aspiring Software Engineer &amp; Web Developer</p>
+          <p id="hero-tagline" class="hero-tagline">
+            Membangun antarmuka web yang bersih, terstruktur, dan mudah dirawat sambil terus mendalami fondasi software engineering.
+          </p>
+          <div class="hero-cta">
+            <a href="#proyek" class="btn btn-primary">Lihat Proyek</a>
+            <a id="cv-link" href="./assets/docs/cv-template.txt" class="btn btn-secondary" download>
+              Unduh Template CV
+            </a>
+          </div>
+          <div id="hero-highlights" class="hero-highlights" aria-label="Ringkasan singkat"></div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="avatar-frame">
+            <img
+              id="hero-avatar"
+              src="./assets/images/avatar-subhan.svg"
+              alt="Avatar Subhan Bugi Pratama"
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Tentang -->
+    <section id="tentang" class="section reveal">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-tag">01. Tentang Saya</p>
+          <h2 class="section-title">Belajar Engineering Lewat Proyek Nyata</h2>
+          <p class="section-desc">
+            Isi bagian ini otomatis dibaca dari file <span class="mono">data/profile.json</span> agar mudah diperbarui tanpa mengubah HTML.
+          </p>
+        </div>
+
+        <div class="about-grid">
+          <div id="about-paragraphs" class="about-text"></div>
+
+          <aside class="code-card" aria-label="Contoh struktur data profil">
+            <div class="code-card-header">
+              <span>data/profile.json</span>
+              <span>JSON</span>
+            </div>
+            <pre id="profile-json-preview" class="code-card-body"></pre>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- Proyek -->
+    <section id="proyek" class="section reveal">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-tag">02. Proyek</p>
+          <h2 class="section-title">Kumpulan Karya &amp; Latihan</h2>
+          <p class="section-desc">
+            Gunakan filter kategori di bawah ini. Semua kartu proyek dirender dinamis dari <span class="mono">data/projects.json</span>.
+          </p>
+        </div>
+
+        <div class="filter-bar" role="group" aria-label="Filter kategori proyek">
+          <button type="button" class="filter-btn is-active" data-filter="all">Semua</button>
+          <button type="button" class="filter-btn" data-filter="frontend">Frontend</button>
+          <button type="button" class="filter-btn" data-filter="web">Web App</button>
+          <button type="button" class="filter-btn" data-filter="backend">Backend</button>
+        </div>
+
+        <div id="projects-grid" class="projects-grid"></div>
+      </div>
+    </section>
+
+    <!-- Keahlian -->
+    <section id="keahlian" class="section reveal">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-tag">03. Keahlian</p>
+          <h2 class="section-title">Stack &amp; Fondasi yang Dipelajari</h2>
+          <p class="section-desc">
+            Daftar keahlian tersimpan di <span class="mono">data/skills.json</span> sehingga mudah ditambahkan seiring progres belajar.
+          </p>
+        </div>
+
+        <div id="skills-grid" class="skills-grid"></div>
+      </div>
+    </section>
+
+    <!-- Perjalanan / Timeline -->
+    <section id="perjalanan" class="section reveal">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-tag">04. Perjalanan</p>
+          <h2 class="section-title">Belajar, Proyek, &amp; Pengalaman</h2>
+          <p class="section-desc">
+            Timeline ini bersumber dari <span class="mono">data/experience.json</span>. Ganti entri placeholder sesuai riwayat aslimu.
+          </p>
+        </div>
+
+        <div id="timeline-list" class="timeline"></div>
+      </div>
+    </section>
+
+    <!-- Kontak -->
+    <section id="kontak" class="section reveal">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-tag">05. Kontak</p>
+          <h2 class="section-title">Mari Terhubung &amp; Diskusi</h2>
+          <p class="section-desc">
+            Form ini dilengkapi validasi JavaScript di sisi klien sebagai latihan keamanan &amp; UX input.
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-card">
+            <h3>Tautan Langsung</h3>
+            <p class="section-desc">Perbarui link email dan media sosial di <span class="mono">data/profile.json</span>.</p>
+            <ul id="contact-links" class="contact-list"></ul>
+          </div>
+
+          <form id="contact-form" class="contact-card" novalidate>
+            <div class="form-group">
+              <label for="contact-name">Nama</label>
+              <input id="contact-name" name="name" type="text" class="form-control" placeholder="Nama lengkap kamu" required />
+            </div>
+            <div class="form-group">
+              <label for="contact-email">Email</label>
+              <input id="contact-email" name="email" type="email" class="form-control" placeholder="nama@email.com" required />
+            </div>
+            <div class="form-group">
+              <label for="contact-message">Pesan</label>
+              <textarea id="contact-message" name="message" rows="4" class="form-control" placeholder="Tulis pesan atau ide kolaborasi..." required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary">Kirim Pesan (Validasi Demo)</button>
+            <div id="form-status" class="form-status" role="status" hidden></div>
+            <p class="form-hint">
+              Catatan engineering: proyek ini tidak menyimpan API key di frontend. Untuk mengirim email sungguhan, hubungkan ke backend atau layanan seperti Formspree.
+            </p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Modal Detail Proyek -->
+  <div id="project-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="modal-title" hidden>
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <div>
+          <p id="modal-category" class="project-meta"></p>
+          <h3 id="modal-title" class="section-title">Judul Proyek</h3>
+        </div>
+        <button id="modal-close-btn" type="button" class="icon-btn" aria-label="Tutup detail proyek">✕</button>
+      </div>
+      <img id="modal-image" class="modal-image" src="" alt="" />
+      <p id="modal-description" class="section-desc"></p>
+      <ul id="modal-highlights" class="modal-highlights"></ul>
+      <ul id="modal-tags" class="tag-list"></ul>
+      <div class="project-actions">
+        <a id="modal-repo-link" href="#" class="btn btn-primary btn-sm" target="_blank" rel="noopener noreferrer">
+          Buka Repositori
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="footer-year">2026</span> <span id="footer-name">Subhan Bugi Pratama</span>. Dibangun dengan HTML, CSS, JS, &amp; JSON.</p>
+      <p class="mono">siap dibuka di Google Antigravity IDE</p>
+    </div>
+  </footer>
+
+  <script type="module" src="./js/main.js"></script>
+</body>
+</html>

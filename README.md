@@ -1,11 +1,11 @@
-# Portofolio — Subhan Bugi Pratama
+# Portofolio — Subhan Bugi Ramadhana
 
 Proyek website portofolio sederhana yang dirancang modular untuk belajar **software engineering** dengan **HTML5, CSS3, JavaScript ES Modules, dan data JSON terpisah** (tanpa perlu install framework berat).
 
 ## Struktur Folder
 
 ```text
-portofolio-subhan-bugi-pratama/
+portofolio-subhan-bugi-ramadhana/
 ├── index.html              # Kerangka halaman utama (HTML5 semantik)
 ├── package.json            # Metadata proyek & script server lokal
 ├── .gitignore              # Daftar file yang tidak ikut ke Git
@@ -37,9 +37,9 @@ portofolio-subhan-bugi-pratama/
 
 ## Cara Membuka di Google Antigravity IDE
 
-1. **Ekstrak file ZIP** ini ke folder kerja kamu (misalnya `Documents/portofolio-subhan-bugi-pratama`).
+1. **Ekstrak file ZIP** ini ke folder kerja kamu (misalnya `Documents/portofolio-subhan-bugi-ramadhana`).
 2. Buka **Google Antigravity App / Antigravity IDE**.
-3. Buat proyek baru (**New Project** → **Add Folder**) atau gunakan **File → Open Folder**, lalu pilih folder `portofolio-subhan-bugi-pratama`.
+3. Buat proyek baru (**New Project** → **Add Folder**) atau gunakan **File → Open Folder**, lalu pilih folder `portofolio-subhan-bugi-ramadhana`.
 4. **Jalankan server lokal** (wajib agar browser tidak memblokir `fetch()` JSON karena aturan CORS):
    Buka terminal di Antigravity lalu jalankan salah satu perintah berikut:
    ```bash
@@ -56,7 +56,7 @@ portofolio-subhan-bugi-pratama/
 - **Profil & Kontak:** Edit `data/profile.json`.
 - **Proyek:** Tambah/ubah objek di dalam array `projects` pada `data/projects.json`.
 - **Foto Avatar / Gambar Proyek:** Simpan file `.jpg`/`.png`/`.webp`/`.svg` di `assets/images/`, lalu ubah path `"avatar"` atau `"image"` di JSON.
-- **CV:** Taruh file PDF asli di `assets/docs/cv-subhan-bugi-pratama.pdf`, lalu ubah `"cvPath"` di `data/profile.json`.
+- **CV:** Taruh file PDF asli di `assets/docs/cv-subhan-bugi-ramadhana.pdf`, lalu ubah `"cvPath"` di `data/profile.json`.
 - **Warna Tema:** Ubah nilai variabel CSS di `css/variables.css`.
 
 ## Ide Latihan Lanjutan (Software Engineering)

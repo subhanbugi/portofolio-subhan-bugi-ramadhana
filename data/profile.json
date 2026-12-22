@@ -1,10 +1,10 @@
 {
-  "name": "Subhan Bugi Pratama",
+  "name": "Subhan Bugi Ramadhana",
   "initials": "SB",
   "role": "Aspiring Software Engineer & Web Developer",
   "tagline": "Membangun antarmuka web yang bersih, terstruktur, dan mudah dirawat sambil terus mendalami fondasi software engineering.",
   "bio": [
-    "Halo! Saya Subhan Bugi Pratama, pembelajar dan pengembang web yang fokus pada pembuatan aplikasi berbasis HTML, CSS, JavaScript, serta konsep rekayasa perangkat lunak yang rapi.",
+    "Halo! Saya Subhan Bugi Ramadhana, pembelajar dan pengembang web yang fokus pada pembuatan aplikasi berbasis HTML, CSS, JavaScript, serta konsep rekayasa perangkat lunak yang rapi.",
     "Saat ini saya aktif mengeksplorasi pemisahan arsitektur kode, konsumsi data JSON/API, desain responsif, dan alur kerja pengembangan modern menggunakan Google Antigravity IDE."
   ],
   "location": "Indonesia",
@@ -12,7 +12,7 @@
   "avatar": "./assets/images/avatar-subhan.svg",
   "cvPath": "./assets/docs/cv-template.txt",
   "contact": {
-    "email": "subhan.pratama@example.com",
+    "email": "subhan.ramadhana@example.com",
     "github": "https://github.com/username-kamu",
     "linkedin": "https://linkedin.com/in/username-kamu",
     "instagram": "https://instagram.com/username-kamu"

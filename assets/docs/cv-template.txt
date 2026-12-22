@@ -1,10 +1,10 @@
-TEMPLATE CV - SUBHAN BUGI PRATAMA
+TEMPLATE CV - SUBHAN BUGI RAMADHANA
 ==================================
-Catatan: Ganti file ini dengan PDF CV asli kamu (misalnya cv-subhan-bugi-pratama.pdf),
-lalu perbarui nilai "cvPath" di file data/profile.json menjadi "./assets/docs/cv-subhan-bugi-pratama.pdf".
+Catatan: Ganti file ini dengan PDF CV asli kamu (misalnya cv-subhan-bugi-ramadhana.pdf),
+lalu perbarui nilai "cvPath" di file data/profile.json menjadi "./assets/docs/cv-subhan-bugi-ramadhana.pdf".
 
 1. INFORMASI KONTAK
-   Nama     : Subhan Bugi Pratama
+   Nama     : Subhan Bugi Ramadhana
    Email    : [isi-email-kamu@example.com]
    GitHub   : [https://github.com/username-kamu]
    LinkedIn : [https://linkedin.com/in/username-kamu]

@@ -1,95 +1,165 @@
 {
   "projects": [
     {
-      "id": "taskflow-app",
-      "title": "TaskFlow - Manajemen Tugas Harian",
-      "category": "frontend",
+      "id": "smart-wheelchair",
+      "title": "Smart Wheelchair (SMART-WHEEL)",
+      "category": "iot",
       "year": "2026",
       "featured": true,
-      "summary": "Aplikasi pencatat tugas ringan dengan filter status, penyimpanan lokal browser, dan antarmuka responsif.",
-      "description": "Proyek latihan untuk memahami manipulasi DOM, pemisahan fungsi state dari tampilan UI, serta persistensi data menggunakan localStorage tanpa library eksternal.",
+      "summary": "Prototipe kursi roda elektrik mini berbasis machine learning yang mengenali 3 kondisi jalan dan menyesuaikan kecepatan secara otomatis.",
+      "description": "Proyek mata kuliah IoT & Machine Learning (Oktober – Desember 2026). Mengenali kondisi jalan mulus, bergelombang, dan berlubang dari sensor inersia, serta dikendalikan lewat remote ESP32-C3 menggunakan komunikasi ESP-NOW.",
       "tech": [
-        "HTML5",
-        "CSS3",
-        "JavaScript",
-        "localStorage"
+        "Arduino Uno",
+        "ESP32-S3",
+        "ESP32-C3",
+        "ESP-NOW"
       ],
       "image": "./assets/images/project-taskflow.svg",
       "highlights": [
-        "CRUD tugas (tambah, tandai selesai, hapus) dengan struktur fungsi modular.",
-        "Filter tampilan Semua, Aktif, dan Selesai.",
-        "Penyimpanan otomatis di browser menggunakan localStorage."
+        "Integrasi perangkat keras, wiring, soldering, dan perakitan seluruh komponen prototipe.",
+        "Troubleshooting sensor dengan arsitektur dua mikrokontroler (Arduino Uno & ESP32-S3).",
+        "Perakitan dan penyesuaian mekanis bodi prototipe hasil 3D printing bersama tim."
       ],
       "demoUrl": "#",
-      "repoUrl": "https://github.com/username-kamu/taskflow-app"
+      "repoUrl": "https://github.com/subhanbugi"
     },
     {
-      "id": "weather-dashboard",
-      "title": "CekCuaca - Dashboard Info Cuaca",
-      "category": "web",
+      "id": "robot-line-follower-api",
+      "title": "Robot Line Follower dengan Deteksi Api",
+      "category": "robotika",
       "year": "2026",
       "featured": true,
-      "summary": "Antarmuka dashboard cuaca modular yang dirancang untuk mengonsumsi data JSON dari REST API publik.",
-      "description": "Dirancang untuk mempraktikkan asynchronous JavaScript (fetch, async/await), penanganan status loading dan error jaringan, serta tata letak CSS Grid yang adaptif.",
+      "summary": "Robot pengikut garis dengan kamera computer vision untuk logika start, sensor api, dan kipas pemadam di titik finish.",
+      "description": "Proyek mata kuliah Robotika (November – Desember 2026). Kamera computer vision mendeteksi api lilin untuk memulai robot, lalu robot mengikuti garis, mengarahkan kipas ke api, memadamkannya, dan kembali ke base.",
       "tech": [
-        "HTML5",
-        "CSS Grid",
-        "Fetch API",
-        "JSON"
-      ],
-      "image": "./assets/images/project-weather.svg",
-      "highlights": [
-        "Pemisahan layer pengambil data dan komponen renderer UI.",
-        "Penanganan kondisi error saat koneksi gagal atau kota tidak ditemukan.",
-        "Tampilan kartu metrik yang tetap rapi di layar ponsel dan desktop."
-      ],
-      "demoUrl": "#",
-      "repoUrl": "https://github.com/username-kamu/cekcuaca-web"
-    },
-    {
-      "id": "finote-tracker",
-      "title": "FinNote - Catatan Keuangan Pribadi",
-      "category": "frontend",
-      "year": "2025",
-      "featured": true,
-      "summary": "Aplikasi pencatatan pemasukan dan pengeluaran sederhana dengan ringkasan saldo otomatis.",
-      "description": "Berfokus pada pengolahan data array di JavaScript (map, filter, reduce), validasi input form agar tidak ada angka negatif/kosong, serta format mata uang Rupiah.",
-      "tech": [
-        "JavaScript ES6",
-        "CSS Variables",
-        "Intl API"
-      ],
-      "image": "./assets/images/project-finance.svg",
-      "highlights": [
-        "Kalkulasi saldo real-time dengan Array.prototype.reduce.",
-        "Format angka Rupiah konsisten memakai Intl.NumberFormat.",
-        "Validasi form di sisi klien untuk mencegah data tidak valid."
-      ],
-      "demoUrl": "#",
-      "repoUrl": "https://github.com/username-kamu/finnote-tracker"
-    },
-    {
-      "id": "notes-rest-api",
-      "title": "Simple Notes REST API Design",
-      "category": "backend",
-      "year": "2025",
-      "featured": false,
-      "summary": "Rancangan skema endpoint CRUD dan dokumentasi kontrak JSON untuk aplikasi catatan berbasis backend.",
-      "description": "Latihan memahami prinsip dasar RESTful API: pemetaan metode HTTP (GET, POST, PUT, DELETE), struktur status code, dan format respons error yang konsisten.",
-      "tech": [
-        "REST API",
-        "JSON Schema",
-        "Node.js",
-        "Git"
+        "Fusion 360",
+        "Mikrokontroler",
+        "Sensor Api",
+        "Driver Motor"
       ],
       "image": "./assets/images/project-api.svg",
       "highlights": [
-        "Dokumentasi endpoint standar dengan contoh request/response JSON.",
-        "Standarisasi kode status HTTP (200, 201, 400, 404, 500).",
-        "Pemisahan antara layer route, controller, dan data."
+        "Membuat rancangan awal sasis robot menggunakan Fusion 360.",
+        "Pemasangan komponen, wiring, dan integrasi mikrokontroler, sensor garis, sensor api, driver motor, & motor DC.",
+        "Integrasi sensor api sebagai penentu arah gerak kipas saat pengujian prototipe."
       ],
       "demoUrl": "#",
-      "repoUrl": "https://github.com/username-kamu/simple-notes-api"
+      "repoUrl": "https://github.com/subhanbugi"
+    },
+    {
+      "id": "satria-istco",
+      "title": "SATRIA — Autentikasi Batik NFC & AI",
+      "category": "iot",
+      "year": "2026",
+      "featured": true,
+      "summary": "Proposal sistem autentikasi batik berbasis NFC (NTAG216, HMAC-SHA256) dan AI Analytics untuk UMKM pembatik.",
+      "description": "Kompetisi IST.CO 2026 Vol. III (Juni 2026) — meraih Juara 1 & Best Presentation (Tim Titik Dua, UPI, kategori Smart Innovation Solution). Berupa rancangan konsep sistem tanpa prototipe fisik.",
+      "tech": [
+        "NFC NTAG216",
+        "HMAC-SHA256",
+        "AI Analytics",
+        "System Design"
+      ],
+      "image": "./assets/images/project-weather.svg",
+      "highlights": [
+        "Juara 1 dan Best Presentation di IST.CO 2026 Vol. III (Universitas Malikussaleh).",
+        "Konsep verifikasi keaslian produk batik dan intelijen pasar untuk pembatik UMKM.",
+        "Berperan dalam diskusi dan penyusunan rancangan alur sistem secara keseluruhan."
+      ],
+      "demoUrl": "#",
+      "repoUrl": "https://github.com/subhanbugi"
+    },
+    {
+      "id": "eco-hydrate-hub",
+      "title": "Eco Hydrate Hub",
+      "category": "desain",
+      "year": "2026",
+      "featured": false,
+      "summary": "Konsep fasilitas kampus pintar yang memadukan antarmuka Figma dengan prototipe fisik dispenser air.",
+      "description": "Proyek mata kuliah Interaction Design (April – Juni 2026). Mengembangkan fitur berorientasi pengguna menggunakan metode empathize, define, prototype, testing, dan evaluation.",
+      "tech": [
+        "Figma",
+        "UI/UX",
+        "Interaction Design",
+        "Prototyping"
+      ],
+      "image": "./assets/images/project-finance.svg",
+      "highlights": [
+        "Rancangan antarmuka pengguna menggunakan Figma.",
+        "Integrasi konsep digital dengan prototipe fisik dispenser.",
+        "Penerapan proses design thinking dari empathize hingga evaluation."
+      ],
+      "demoUrl": "#",
+      "repoUrl": "https://github.com/subhanbugi"
+    },
+    {
+      "id": "hydroponic-embedded",
+      "title": "Real-Time Hydroponic Embedded System",
+      "category": "iot",
+      "year": "2025",
+      "featured": true,
+      "summary": "Sistem hidroponik otomatis berbasis Arduino dengan pemantauan suhu, TDS, serta ketinggian air secara real-time.",
+      "description": "Proyek mata kuliah Sensor dan Sistem Tertanam (Oktober – Desember 2025). Menggunakan relay otomatis untuk kendali pompa, tampilan LCD, dan pengiriman data serial berkala ke spreadsheet.",
+      "tech": [
+        "Arduino",
+        "TDS & DHT22",
+        "Ultrasonik",
+        "Relay"
+      ],
+      "image": "./assets/images/project-taskflow.svg",
+      "highlights": [
+        "Integrasi sensor TDS, DHT22, dan ultrasonik untuk pemantauan real-time.",
+        "Kendali pompa otomatis melalui relay saat water level tanaman rendah.",
+        "Perancangan tata letak, struktur alat, dan logging data serial ke spreadsheet."
+      ],
+      "demoUrl": "#",
+      "repoUrl": "https://github.com/subhanbugi"
+    },
+    {
+      "id": "hydraulic-mini-crane",
+      "title": "Hydraulic Mini Crane",
+      "category": "mekanik",
+      "year": "2025",
+      "featured": false,
+      "summary": "Prototipe mini crane bertenaga hidraulik dengan prinsip kesetimbangan benda tegar dan momen gaya.",
+      "description": "Proyek mata kuliah Kinematika dan Dinamika Teknik (Maret – Juni 2025). Menggunakan air sebagai pemberat di sisi belakang untuk menyeimbangkan beban lengan crane.",
+      "tech": [
+        "Hidraulik",
+        "Kinematika",
+        "Analisis Torsi",
+        "Prototyping"
+      ],
+      "image": "./assets/images/project-api.svg",
+      "highlights": [
+        "Penerapan prinsip kerja hidraulika pada prototipe mini crane.",
+        "Penerapan kesetimbangan benda tegar dan perhitungan momen gaya.",
+        "Sistem penyeimbang beban belakang menggunakan pemberat air."
+      ],
+      "demoUrl": "#",
+      "repoUrl": "https://github.com/subhanbugi"
+    },
+    {
+      "id": "water-level-indicator",
+      "title": "Transistor-Based Water Level Indicator",
+      "category": "mekanik",
+      "year": "2025",
+      "featured": false,
+      "summary": "Rangkaian pendeteksi dan indikator ketinggian air berbasis transistor dengan 3 LED dan 1 buzzer.",
+      "description": "Proyek Elektronika (November 2024 – Januari 2025). Menunjukkan empat level ketinggian air dengan logika rangkaian elektronik, perakitan komponen, dan soldering.",
+      "tech": [
+        "Transistor",
+        "LED & Buzzer",
+        "Soldering",
+        "Elektronika"
+      ],
+      "image": "./assets/images/project-weather.svg",
+      "highlights": [
+        "Deteksi empat level ketinggian air secara real-time dengan transistor.",
+        "Indikator visual (3 LED) dan audio (buzzer).",
+        "Perakitan komponen dan penyolderan rangkaian secara mandiri."
+      ],
+      "demoUrl": "#",
+      "repoUrl": "https://github.com/subhanbugi"
     }
   ]
 }

@@ -1,35 +1,34 @@
 {
   "name": "Subhan Bugi Ramadhana",
   "initials": "SB",
-  "role": "Aspiring Software Engineer & Web Developer",
-  "tagline": "Membangun antarmuka web yang bersih, terstruktur, dan mudah dirawat sambil terus mendalami fondasi software engineering.",
+  "role": "Mekatronika & Kecerdasan Buatan | Sistem Tertanam | IoT | Otomotif",
+  "tagline": "Mahasiswa Mekatronika & Kecerdasan Buatan UPI dengan latar belakang SMK otomotif serta pengalaman praktik di mekanik otomotif, elektronika, robotika, sistem tertanam, dan IoT.",
   "bio": [
-    "Halo! Saya Subhan Bugi Ramadhana, pembelajar dan pengembang web yang fokus pada pembuatan aplikasi berbasis HTML, CSS, JavaScript, serta konsep rekayasa perangkat lunak yang rapi.",
-    "Saat ini saya aktif mengeksplorasi pemisahan arsitektur kode, konsumsi data JSON/API, desain responsif, dan alur kerja pengembangan modern menggunakan Google Antigravity IDE."
+    "Mahasiswa Mekatronika dan Kecerdasan Buatan Universitas Pendidikan Indonesia (Kampus Purwakarta) dengan latar belakang SMK otomotif serta pengalaman praktik di bidang mekanik otomotif dan proyek rekayasa yang mencakup elektronika, robotika, sistem tertanam, dan IoT.",
+    "Terbiasa dengan perakitan perangkat keras, integrasi sensor, wiring, soldering, dan troubleshooting. Tertarik menerapkan pengetahuan mekatronika dan otomasi untuk memecahkan permasalahan teknis di lingkungan industri."
   ],
-  "location": "Indonesia",
-  "availability": "Terbuka untuk kolaborasi & proyek belajar",
+  "location": "Purwakarta, Jawa Barat",
+  "availability": "Terbuka untuk kolaborasi, proyek rekayasa & magang",
   "avatar": "./assets/images/avatar-subhan.svg",
   "cvPath": "./assets/docs/cv-subhan-bugi-ramadhana.pdf",
   "contact": {
-    "email": "subhan.ramadhana@example.com",
-    "github": "https://github.com/username-kamu",
-    "linkedin": "https://linkedin.com/in/username-kamu",
-    "instagram": "https://instagram.com/username-kamu"
+    "email": "subhanbugi@upi.edu",
+    "github": "https://github.com/subhanbugi",
+    "linkedin": "https://www.linkedin.com/in/subhan-bugi-ramadhana-4b3706329",
+    "instagram": "https://instagram.com/subhanbugi"
   },
   "highlights": [
     {
-      "label": "Fokus Utama",
-      "value": "Web Dev"
+      "label": "IPK UPI",
+      "value": "3.64"
     },
     {
-      "label": "Proyek Latihan",
-      "value": "04+"
+      "label": "Proyek Rekayasa",
+      "value": "07+"
     },
     {
-      "label": "Pendekatan",
-      "value": "Clean Code"
+      "label": "Penghargaan",
+      "value": "Juara 1"
     }
-  ],
-  "_catatan": "Ubah semua nilai placeholder (email, link sosial media, lokasi, bio) sesuai data asli kamu di file data/profile.json."
+  ]
 }

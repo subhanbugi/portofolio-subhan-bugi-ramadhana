@@ -1,65 +1,65 @@
 {
   "categories": [
     {
-      "title": "Frontend Fundamentals",
-      "description": "Membangun struktur web yang semantik, aksesibel, dan responsif.",
+      "title": "Sistem Tertanam, IoT & Elektronika",
+      "description": "Integrasi perangkat keras, mikrokontroler, komunikasi nirkabel, dan perakitan rangkaian.",
       "items": [
         {
-          "name": "HTML5 Semantik",
-          "level": "Menengah",
-          "note": "Struktur dokumen, form, aksesibilitas dasar"
-        },
-        {
-          "name": "CSS3 (Flexbox & Grid)",
-          "level": "Menengah",
-          "note": "Responsive layout, CSS variables, animasi halus"
-        },
-        {
-          "name": "JavaScript (ES6+)",
-          "level": "Menengah",
-          "note": "DOM manipulation, async/await, array methods"
-        }
-      ]
-    },
-    {
-      "title": "Software Engineering Basics",
-      "description": "Kebiasaan teknis agar kode mudah dibaca, diuji, dan dikembangkan.",
-      "items": [
-        {
-          "name": "Modular Architecture",
-          "level": "Belajar Aktif",
-          "note": "Pemisahan data JSON, logika JS, style CSS"
-        },
-        {
-          "name": "JSON & REST API",
-          "level": "Belajar Aktif",
-          "note": "Konsumsi API, parsing JSON, error handling"
-        },
-        {
-          "name": "Debugging & DevTools",
-          "level": "Fondasi",
-          "note": "Membaca error console, inspeksi DOM & Network"
-        }
-      ]
-    },
-    {
-      "title": "Tools & Workflow",
-      "description": "Alat kerja harian untuk menulis dan mengelola versi proyek.",
-      "items": [
-        {
-          "name": "Google Antigravity IDE",
+          "name": "Arduino & ESP32",
           "level": "Aktif Dipakai",
-          "note": "Editor, terminal lokal, dan agent workflow"
+          "note": "Arduino Uno, ESP32-S3, ESP32-C3, ESP-NOW"
         },
         {
-          "name": "Git & GitHub",
-          "level": "Fondasi",
-          "note": "Commit, branching dasar, dokumentasi README"
-        },
-        {
-          "name": "Browser Storage",
+          "name": "Elektronika & Kelistrikan",
           "level": "Menengah",
-          "note": "localStorage untuk preferensi & data sederhana"
+          "note": "Logika rangkaian, integrasi sensor, wiring, soldering"
+        },
+        {
+          "name": "Hardware Troubleshooting",
+          "level": "Menengah",
+          "note": "Perakitan perangkat keras & kendali aktuator/pompa"
+        }
+      ]
+    },
+    {
+      "title": "Mekanik, Otomotif & CAD",
+      "description": "Kompetensi perawatan otomotif bersertifikasi BNSP serta desain dan simulasi teknik.",
+      "items": [
+        {
+          "name": "Mekanik & Otomotif",
+          "level": "BNSP",
+          "note": "Servis berkala, rem, engine overhaul, hidraulik, torsi"
+        },
+        {
+          "name": "CAD & 3D Modeling",
+          "level": "Menengah",
+          "note": "SolidWorks, AutoCAD, SketchUp, Fusion 360"
+        },
+        {
+          "name": "Simulasi Teknik",
+          "level": "Menengah",
+          "note": "MATLAB, Proteus, dan Wokwi"
+        }
+      ]
+    },
+    {
+      "title": "Pemrograman, Data & Profesional",
+      "description": "Perangkat lunak pendukung rekayasa serta kemampuan kolaborasi tim.",
+      "items": [
+        {
+          "name": "Software & Coding",
+          "level": "Dasar–Menengah",
+          "note": "SQL, Arduino IDE, Figma, Python & OpenCV (dasar)"
+        },
+        {
+          "name": "Sertifikasi Pendukung",
+          "level": "Tersertifikasi",
+          "note": "BNSP Engine Junior, IBM SQL 101, Huawei Overview of AI"
+        },
+        {
+          "name": "Soft Skills",
+          "level": "Aktif Dipakai",
+          "note": "Pemecahan masalah, kerja tim, koordinasi & dokumentasi"
         }
       ]
     }
